@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="logo">
+    <file>logo.png</file>
+  </qresource>
+  <qresource prefix="new file">
+    <file>streamline-sharp-color--new-file-flat.png</file>
+  </qresource>
+</RCC>
